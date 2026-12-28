@@ -1,5 +1,15 @@
 {
+    "generation_epoch": 2,
+    "epoch": 2,
+    "last_timestamp": 1798418386,
+    "updated_utc": "2026-12-28 00:39 UTC",
     "status": "ALIVE",
-    "cid": "16e8ea0bf095a8183b840222173e6799e181148d8d7240e6ddc313a1587eccae",
-    "epoch": 1
+    "cid": "3385a0aa7728a4287a26fc02b5d9b59ed62c946c8c2bc2b55baeeee9e828b80323187bbc427c9be34a102008116c62d7fb410dd98395f5898d075e3fbe83c8da",
+    "quantum_cid": "3385a0aa7728a4287a26fc02b5d9b59ed62c946c8c2bc2b55baeeee9e828b80323187bbc427c9be34a102008116c62d7fb410dd98395f5898d075e3fbe83c8da",
+    "donor_source": "live_donor_retina",
+    "features": [
+        0.23,
+        0.0
+    ],
+    "xor_proof": "A ^ B ^ B == A"
 }

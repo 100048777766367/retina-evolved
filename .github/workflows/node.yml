@@ -1,20 +1,51 @@
 name: retina-evolved Lifecycle
+
 on:
   push:
     branches: [ main ]
+  workflow_dispatch:
   schedule:
-    - cron: '30 */4 * * *'
+    - cron: '05 */4 * * *'
+
 permissions:
   contents: write
+
+concurrency:
+  group: retina-evolved-sync
+  cancel-in-progress: false
+
 jobs:
   run-node:
     runs-on: ubuntu-latest
     steps:
-      - name: Kéo mã
-        run: git clone --depth 1 https://github.com/${{ github.repository }}.git .
-      - name: Python 3.14
+      - name: Kéo mã nguồn Retina-Evolved
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Thiết lập Python 3.14
         uses: actions/setup-python@v7
         with:
           python-version: '3.14'
-      - name: Chạy động cơ
+
+      - name: Vận hành động cơ Retina-Evolved
+        env:
+          REPO_OWNER: ${{ github.repository_owner }}
         run: python -B kernel.py
+
+      - name: Đồng bộ trạng thái tiến hóa lên Git
+        run: |
+          git config --global user.name "Bodhi-Retina-Evolved-Bot"
+          git config --global user.email "bot@retinaevolved.bodhi"
+          git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+          TARGET_BRANCH=$(git rev-parse --abbrev-ref HEAD)
+          [ "$TARGET_BRANCH" = "HEAD" ] || [ -z "$TARGET_BRANCH" ] && TARGET_BRANCH="main"
+          git fetch origin "$TARGET_BRANCH"
+          git reset origin/"$TARGET_BRANCH"
+          git add synapses/state.json synapse_forward.json README.md 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "👁️ [Retina-Evolved] Kiểm định Siêu XOR & Phát sóng giao cảm #(1+N) [skip ci]"
+            git push origin "HEAD:$TARGET_BRANCH"
+          else
+            echo "Không có biến đổi mới."
+          fi

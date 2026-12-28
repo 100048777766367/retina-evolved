@@ -1,11 +1,11 @@
 {
-    "generation_epoch": 2,
-    "epoch": 2,
-    "last_timestamp": 1798418386,
-    "updated_utc": "2026-12-28 00:39 UTC",
+    "generation_epoch": 3,
+    "epoch": 3,
+    "last_timestamp": 1798462635,
+    "updated_utc": "2026-12-28 12:57 UTC",
     "status": "ALIVE",
-    "cid": "3385a0aa7728a4287a26fc02b5d9b59ed62c946c8c2bc2b55baeeee9e828b80323187bbc427c9be34a102008116c62d7fb410dd98395f5898d075e3fbe83c8da",
-    "quantum_cid": "3385a0aa7728a4287a26fc02b5d9b59ed62c946c8c2bc2b55baeeee9e828b80323187bbc427c9be34a102008116c62d7fb410dd98395f5898d075e3fbe83c8da",
+    "cid": "29e1106cafca28e850698206e348e50dc0082be5ba42a9a680b2f859a9aecadec17dc7c82c04defb8dba8f67875627dfcc2551be6d458294f4fb426f8d1ed61d",
+    "quantum_cid": "29e1106cafca28e850698206e348e50dc0082be5ba42a9a680b2f859a9aecadec17dc7c82c04defb8dba8f67875627dfcc2551be6d458294f4fb426f8d1ed61d",
     "donor_source": "live_donor_retina",
     "features": [
         0.23,

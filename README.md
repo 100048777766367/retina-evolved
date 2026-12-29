@@ -1,7 +1,7 @@
 # 👁️ BODHI RETINA-EVOLVED — THỂ TIẾN HÓA THỊ GIÁC (`SIEU_XOR_SINGULARITY`)
 
-> **Hợp đồng:** `bodhi.retina-evolved.v1` | **Nút hiến mẫu (Read-Only):** `retina` | **Kỷ nguyên:** `#3` | **Cập nhật:** `2026-12-28 12:57 UTC`
-> **Chứng chỉ lượng tử CID:** `29e1106cafca28e850698206...`
+> **Hợp đồng:** `bodhi.retina-evolved.v1` | **Nút hiến mẫu (Read-Only):** `retina` | **Kỷ nguyên:** `#4` | **Cập nhật:** `2026-12-29 00:36 UTC`
+> **Chứng chỉ lượng tử CID:** `f530e37a863c2a94775de472...`
 
 | Trục Kiểm Định | Trạng Thái | Chi Tiết |
 | :--- | :---: | :--- |

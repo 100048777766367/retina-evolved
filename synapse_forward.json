@@ -2,12 +2,12 @@
     "contract": "bodhi.retina-evolved.v1",
     "identity": "100048777766367/retina-evolved",
     "ancestor_donor": "100048777766367/retina",
-    "epoch": 13,
-    "timestamp": 1798807057,
+    "epoch": 14,
+    "timestamp": 1798841312,
     "features": [
         0.23,
         0.0
     ],
-    "cid": "d5d18c630aaae65398463335755cc73cb6cdd222556d67291f8d2e1ea441627c4854ac7d989d50d0fc951747e2618b0ae3f714f38cefc96c81c18a38539ec1cb",
+    "cid": "815acbe4e975cb102381a91d55312b813bd08a9bff3e0d5bac53ed237f5c01ca9b7d994a99e0ebda1bc260301055f03e90ac0feec92dadfe17a8abd40993e2b5",
     "proof": "SIEU_XOR_SINGULARITY_VALID"
 }
